@@ -11,7 +11,11 @@ export async function GET() {
       orderBy: { createdAt: "desc" },
     });
 
-    return NextResponse.json(data ?? {}, { status: 200 });
+    return NextResponse.json(data ?? {}, { status: 200, headers: {
+        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Allow-Methods": "GET,POST,PATCH,OPTIONS",
+        "Access-Control-Allow-Headers": "Content-Type, Authorization",
+    } });
   } catch (err) {
     console.error(err);
     return NextResponse.json({ error: "Erro ao buscar" }, { status: 500 });
