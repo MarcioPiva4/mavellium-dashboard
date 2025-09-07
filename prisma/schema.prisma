@@ -1,0 +1,20 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model FormData {
+  id     String   @id @default(cuid())
+  values Json
+  createdAt DateTime @default(now())
+}
+
+model FormDataTegPro {
+  id     String   @id @default(cuid())
+  values Json
+  createdAt DateTime @default(now())
+}
