@@ -16,13 +16,13 @@ export const formSchema = [
         required: true,
       },      
       {
-        name: "message-garca",
+        name: "title-garca",
         label: "Mensagem sobre o curso, cidade de Garça",
         type: "text",
         required: true,
       },      
       {
-        name: "message-marilia",
+        name: "title-marilia",
         label: "Mensagem sobre o curso, cidade de Marilía",
         type: "text",
         required: true,
